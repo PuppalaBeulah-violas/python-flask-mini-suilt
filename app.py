@@ -5,6 +5,9 @@ app = Flask(__name__)
 @app.route("/welcome")
 def home():
     return "Hello from Flask"
+@app.route("/bcode")
+def home():
+    return redirect(ur_for('Bcode.py')
 
 @app.route("/api/items", methods=["GET", "POST"])
 def items():
